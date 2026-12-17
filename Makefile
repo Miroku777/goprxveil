@@ -17,3 +17,9 @@ build:
 
 start: build
 	./bin/app
+
+test:
+	go test -race ./...
+
+check:
+	go build ./... && go vet ./... && go test -race ./...
